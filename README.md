@@ -1,4 +1,4 @@
-# Jitterbit - API de Pedidos
+API de Pedidos
 
 Esta é uma API desenvolvida em Node.js com Express e PostgreSQL. A API permite o gerenciamento de pedidos (CRUD).
 Pensando a longo prazo, para dar inicio ao uma futura api funcional de pedidos, seria possível adicionar ainda alguns endpoints como um para criar itens, sendo possível determinar a quantidade dele, assim dando a liberdade de criar validações mais reais que possibilitam validar a existencia do item e se está em estoque.
